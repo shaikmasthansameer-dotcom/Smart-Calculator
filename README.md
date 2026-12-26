@@ -1,2 +1,2 @@
 # SmartCalculator
-A modern responsive calculator web application built using HTML, CSS and JavaScript.
+A modern, responsive Casio fx-991EX ClassWiz-inspired scientific calculator built using HTML, CSS, and JavaScript, featuring advanced mathematical operations and a professional calculator interface.
